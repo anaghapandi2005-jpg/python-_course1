@@ -1,0 +1,2 @@
+& "C:/Program Files/Python314/python.exe" "c:/Users/HP/OneDrive/Desktop/python course/poll.py"
+interesting

@@ -1,0 +1,5 @@
+Here’s a clean **paragraph that includes the word *python*** (the programming language):
+
+Python is a versatile programming language widely used for tasks ranging from data analysis and machine learning to web development and automation, and its clear, readable syntax makes it especially popular among beginners as well as experienced developers who need to prototype ideas quickly and efficiently.
+
+If you want a paragraph *about* Python, a paragraph *containing Python code*, or something more specific, just let me know!
